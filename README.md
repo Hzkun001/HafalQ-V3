@@ -52,9 +52,9 @@ Perizinan yang dibutuhkan: akses lokasi (jadwal sholat & kompas kiblat) dan inte
 
 ## Tampilan
 
-| Home | Detail Surah | List Surah | Bookmark |
+| Login | Home | Settings | Darkmode |
 |------|--------------|------------|----------|
-| ![Home](app/assets/home.jpg) | ![Surah](app/assets/surah.jpg) | ![List](app/assets/list.jpg) | ![Bookmark](app/assets/bookmark.jpg) |
+| ![Login](app/assets/login.png) | ![Home](app/assets/home.png) | ![Settings](app/assets/settings.png) | ![darkmode](app/assets/darkmode.png) |
 
 ## Catatan Data
 
